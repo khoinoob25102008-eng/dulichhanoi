@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hà Nội Travel - Nhóm 12A2</title>
+    <style>
+        /* Thiết lập màu sắc Đỏ - Trắng (Tiêu chí 3) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        /* PHẦN 1: HEADER (Đầu trang) */
+        header {
+            background-color: #d32f2f; /* Màu đỏ chủ đạo */
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        /* PHẦN 2: BODY (Thân trang) */
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #d32f2f;
+            border-left: 6px solid #d32f2f;
+            padding-left: 15px;
+            margin-top: 40px;
+        }
+
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            text-align: justify;
+        }
+
+        .spot-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .spot-item {
+            background: #fff;
+            border: 1px solid #f0f0f0;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .spot-item strong {
+            color: #d32f2f;
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        /* PHẦN 3: FOOTER (Chân trang) */
+        footer {
+            background-color: #fcfcfc;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid #eee;
+            margin-top: 80px;
+        }
+
+        .team-info {
+            color: #d32f2f;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .class-tag {
+            color: #888;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KHÁM PHÁ HÀ NỘI</h1>
+        <p>Hành trình qua những dấu ấn thời gian</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Về Thủ Đô Hà Nội</h2>
+            <p class="intro-text">
+                Hà Nội không chỉ là trung tâm kinh tế, chính trị mà còn là linh hồn của đất nước Việt Nam. 
+                Với hơn 1000 năm lịch sử, mỗi con phố, mỗi gốc cây nơi đây đều kể lại những câu chuyện hào hùng và thanh lịch.
+            </p>
+        </section>
+
+        <section>
+            <h2>Điểm Đến Đặc Sắc</h2>
+            <div class="spot-list">
+                <div class="spot-item">
+                    <strong>Hồ Hoàn Kiếm</strong>
+                    Nơi lắng đọng vẻ đẹp thơ mộng của thủ đô, nổi bật với đền Ngọc Sơn cổ kính giữa lòng hồ.
+                </div>
+                <div class="spot-item">
+                    <strong>Văn Miếu - Quốc Tử Giám</strong>
+                    Biểu tượng của truyền thống hiếu học, nơi lưu giữ 82 tấm bia tiến sĩ quý giá.
+                </div>
+                <div class="spot-item">
+                    <strong>Chùa Một Cột</strong>
+                    Kiến trúc hình hoa sen độc nhất vô nhị, một công trình biểu tượng của Phật giáo Việt Nam.
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p class="team-info">Thực hiện bởi: Trần Anh Tú, Bùi Quang Khôi, Vũ Nam Khánh, Nguyễn Minh Long, Ngô Quang Thắng</p>
+        <p class="class-tag">Lớp: 12A2</p>
+    </footer>
+
+</body>
+</html>
